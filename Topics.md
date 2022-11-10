@@ -1,8 +1,9 @@
--What is Machine Learning - The anatomy of a Machine Learning Application
--Data from the real world - CSV files, databases, JSON, XML, Web HTML, Text
--Unstructured, Semi-structured and Structured Data
--The Data pipeline
--Where Data Scientists and ML Engineers spend most of the time. 
+## Introduction
+- What is Machine Learning - The anatomy of a Machine Learning Application
+- Data from the real world - CSV files, databases, JSON, XML, Web HTML, Text
+- Unstructured, Semi-structured and Structured Data
+- The Data pipeline
+- Where Data Scientists and ML Engineers spend most of the time. 
 .
 ## Python CSV Module
 - Read a CSV file and display it
